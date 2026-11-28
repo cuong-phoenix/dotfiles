@@ -44,6 +44,6 @@ if [ "$directory" = "1" ]; then
         cat "$out"".1" > "$out"
         rm "$out"".1"
     else
-        rm "$out"".1"
+        rm -f "$out"".1"
     fi
 fi
