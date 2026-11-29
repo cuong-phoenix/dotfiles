@@ -1,14 +1,14 @@
 # Cuong Phoenix's dotfiles
 
-## 🚀 Setup
+## 🚀 Install
 
 ```sh
-sh -c "$(curl -fsLS get.chezmoi.io)" -- init --apply git@github.com:cuongvuong-phoenix/dotfiles-arch.git
+sh -c "$(curl -fsLS get.chezmoi.io)" -- init --apply git@github.com:cuong-phoenix/dotfiles.git
 ```
 
-# 🧑‍🌾 Manual steps
+## 🫂 Post-install
 
-### 🧹 Avoid collision packages
+### 🧹 Remove unnecessary packages
 
 ```sh
 paru - Rns cachyos-niri-settings swaylock-effects-git swaylock-fancy-git wlogout mako
