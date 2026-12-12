@@ -27,6 +27,7 @@ return {
       -- see `:h vim.filetype.add` for usage
       pattern = {
         ["%.env%.[%w_.-]+"] = "sh",
+        ["%.gitconfig%.[%w_.-]+"] = "gitconfig",
       },
     },
     -- vim options can be configured here

@@ -1,5 +1,5 @@
 [include]
-	path = ~/.delta--one-dark-pro.gitconfig
+	path = ~/.gitconfig.delta
 [color]
 	diff = auto
 	status = auto
@@ -7,20 +7,10 @@
 [core]
 	autocrlf = input
 	editor = nvim
-	pager = delta
 [apply]
 	whitespace = nowarn
 [branch]
 	autosetuprebase = always
-[interactive]
-	diffFilter = delta --color-only --true-color=always
-[delta]
-	navigate = true
-	side-by-side = true
-	true-color = always
-	features = one-dark-pro
-[merge]
-	conflictstyle = zdiff3
 [alias]
 	lg = lg2
 	lg1 = lg1-specific --all

@@ -64,6 +64,7 @@ PACKAGES=(
   "fisher"
   "lazygit"
   "git-delta" # For `lazygit` diff view
+  "difftastic" # Syntax-awared CLI diff
   "dust"
   "tokei"
   "jdupes" # `yazi` plugin

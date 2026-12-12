@@ -1,3 +1,16 @@
+[core]
+    pager = delta
+[interactive]
+    diffFilter = delta --color-only --true-color=always
+[delta]
+    navigate = true
+    side-by-side = true
+    dark = true
+    true-color = always
+    features = one-dark-pro
+[merge]
+    conflictstyle = zdiff3
+
 [delta "one-dark-pro"]
     # Author: https://github.com/cuong-phoenix - derived from VSCode's One Dark Pro - Darker
     # NOTE: Terminals typically doesn't support alpha colors so I used color picker to transform them into regular HEX.
