@@ -19,7 +19,7 @@ return {
   ---@module 'render-markdown'
   ---@type render.md.UserConfig
   opts = {
-    enabled = false, -- disable by default
+    enabled = true,
     render_modes = true,
   },
 }
