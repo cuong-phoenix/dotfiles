@@ -27,3 +27,4 @@ require "lazy_setup"
 require "polish"
 require "auto-snapshot"
 require "custom-editorconfig"
+require("templates").setup()
