@@ -33,6 +33,8 @@ set -gx COLORTERM truecolor
 set -gx EDITOR nvim
 set -gx BAT_THEME TwoDark
 
+fish_add_path ~/.local/bin
+
 # PNPM
 set -gx PNPM_HOME "~/.local/share/pnpm"
 fish_add_path $PNPM_HOME
@@ -46,9 +48,9 @@ fish_add_path $GOPATH/bin
 
 # C/C++ & Ruby
 set -gx ORACLE_HOME /opt/oracle
-set -gx LD_LIBRARY_PATH /opt/oracle/instantclient /usr/local/lib $LD_LIBRARY_PATH
-set -gx PKG_CONFIG_PATH /usr/local/lib/pkgconfig $PKG_CONFIG_PATH
-set -gx GI_TYPELIB_PATH /usr/local/lib/girepository-1.0 $GI_TYPELIB_PATH
+set -gx LD_LIBRARY_PATH /opt/oracle/instantclient ~/.local/opt/arrow-glib/lib $LD_LIBRARY_PATH
+set -gx PKG_CONFIG_PATH ~/.local/opt/arrow-glib/lib/pkgconfig $PKG_CONFIG_PATH
+set -gx GI_TYPELIB_PATH ~/.local/opt/arrow-glib/lib/girepository-1.0 $GI_TYPELIB_PATH
 
 set -gx RUBY_YJIT_ENABLE 1
 
