@@ -42,6 +42,7 @@ prepend_preloaders = [
   # { url = "*.xlsx", run = "duckdb", multi = false }
 ]
 
+# ---------------- [opener] ----------------
 # Run `.sh` files
 [[opener.run_sh]]
 run = "sh %s1"
@@ -54,6 +55,12 @@ run = "sh %s1"
 orphan = true
 desc = "Run in Background"
 for = "linux"
+
+[[opener.run_app_image]]
+run = "%s1"
+orphan = true
+desc = "Run AppImage"
+for = "unix"
 
 # Edit images
 [[opener.edit_image]]
@@ -81,13 +88,14 @@ orphan = true
 desc = "Dedup lines"
 for = "linux"
 
+# ---------------- [open] ----------------
 [[open.prepend_rules]]
 mime = "text/shellscript"
 use = ["edit", "run_sh"]
 
 [[open.prepend_rules]]
-mime = "application/pie-executable"
-use = ["open", "run_sh"]
+url = "*.AppImage"
+use = ["run_app_image"]
 
 [[open.prepend_rules]]
 mime = "image/*"
