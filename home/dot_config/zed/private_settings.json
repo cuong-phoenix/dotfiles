@@ -163,6 +163,7 @@
       "code_actions_on_format": {
         "source.fixAll.eslint": true,
       },
+      "language_servers": ["vtsls", "vue-language-server", "..."],
     },
     "Python": {
       "tab_size": 4,
