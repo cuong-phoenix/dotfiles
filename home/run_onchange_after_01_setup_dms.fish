@@ -1,6 +1,8 @@
 #!/bin/fish
 
 printf "\n======== [dms] ========\n"
+dms systemd enable
+
 set DMS_PLUGINS (dms plugins list)
 
 function install_plugin_if_not_exist -a id -a name
